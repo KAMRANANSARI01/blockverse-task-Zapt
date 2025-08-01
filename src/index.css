@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .btn1 {
+    @apply border-2 border-blue-500 bg-blue-600 px-8 py-3  text-white rounded-md shadow-md  w-fit;
+  }
+  .btn2 {
+    @apply px-8 py-3 bg-transparent  border-2 border-blue-500 text-blue-500 rounded-md  shadow-md;
+  }
+}
