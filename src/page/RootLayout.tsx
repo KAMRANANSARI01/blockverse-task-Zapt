@@ -7,8 +7,8 @@ const RootLayout: React.FC = () => {
 
   return (
     <>
-      {/* <Navbar /> */}
-      <main className=" sm:px-5 lg:px-10 xl:px-20">
+      <Navbar />
+      <main >
         <Outlet />
       </main>
       {/* <Footer /> */}
@@ -17,3 +17,4 @@ const RootLayout: React.FC = () => {
 };
 
 export default RootLayout;
+// className=" sm:px-5 lg:px-10 xl:px-20"
